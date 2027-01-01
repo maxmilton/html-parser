@@ -5,7 +5,7 @@
     "": {
       "name": "@maxmilton/html-parser",
       "devDependencies": {
-        "@maxmilton/oxlint-config": "0.0.24",
+        "@maxmilton/oxlint-config": "0.0.26",
         "@types/bun": "1.4.5",
         "dts-buddy": "0.8.3",
         "oxfmt": "0.80.0",
@@ -26,7 +26,7 @@
 
     "@jridgewell/trace-mapping": ["@jridgewell/trace-mapping@0.3.31", "", { "dependencies": { "@jridgewell/resolve-uri": "^3.1.0", "@jridgewell/sourcemap-codec": "^1.4.14" } }, "sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw=="],
 
-    "@maxmilton/oxlint-config": ["@maxmilton/oxlint-config@0.0.24", "", { "peerDependencies": { "oxlint": "^1.88.0" }, "optionalPeers": ["oxlint"] }, "sha512-qu6urzOpAuTGW5pwwnYte9an3JIJT4cBLn5seR0Xj7/fy9X1F5le0QgOnMTF8FHV5Xz+8DiHgciDYqBsSmW7xw=="],
+    "@maxmilton/oxlint-config": ["@maxmilton/oxlint-config@0.0.26", "", { "peerDependencies": { "oxlint": "^1.97.0" }, "optionalPeers": ["oxlint"] }, "sha512-7ITwLNEXCeCa+nThrZB+L20++fRnovRGlsEYuxaWxV7Rinqnf/TGq/NktddCdbubxqsBGA3LAwkER58zOXNyoA=="],
 
     "@oxfmt/binding-android-arm-eabi": ["@oxfmt/binding-android-arm-eabi@0.80.0", "", { "os": "android", "cpu": "arm" }, "sha512-IKgbKL684l/0zb1yAIr7YkqmUsZmO6O02ELkb+78SLFsDJAJxCtPtLypHGUGNpeOrsdIHXIZMxYGo/9QYSHuhg=="],
 
